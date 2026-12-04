@@ -1,0 +1,20 @@
+{
+  "name": "geckodriver_autoinstaller",
+  "package": "geckodriver-autoinstaller",
+  "version": "1.0.0",
+  "title": "مكتبة geckodriver_autoinstaller — مكتبة geckodriver_autoinstaller للغة APL للغة APL",
+  "description": "مكتبة geckodriver_autoinstaller للغة APL. كلمات عربية للغة APL تلف حزمة geckodriver_autoinstaller.",
+  "entry": "geckodriver_autoinstaller_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "geckodriver-autoinstaller"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "geckodriver_autoinstaller"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-geckodriver_autoinstaller"
+}
