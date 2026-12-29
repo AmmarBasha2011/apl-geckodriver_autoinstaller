@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة geckodriver_autoinstaller للغة APL
 
 مكتبة geckodriver_autoinstaller للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `geckodriver_autoinstaller`.
